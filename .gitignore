@@ -1,0 +1,54 @@
+# 依赖
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# 构建输出
+dist/
+build/
+*.tsbuildinfo
+
+# 测试
+coverage/
+.nyc_output/
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+
+# 输出目录
+output/
+outputs/
+converted/
+
+# 日志
+logs/
+*.log
+
+# 图片提取目录
+images/
+extracted-images/
+
+# OCR 训练数据
+train-data/
+*.traineddata
